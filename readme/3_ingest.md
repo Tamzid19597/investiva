@@ -61,7 +61,7 @@ cp terraform.tfvars.example terraform.tfvars
 
 Edit `terraform.tfvars` and set your values:
 ```hcl
-aws_region = "ca-central-1"  # Use your DEFAULT_AWS_REGION from .env
+aws_region = "us-east-1"  # Use your DEFAULT_AWS_REGION from .env
 sagemaker_endpoint_name = "investiva-embedding-endpoint"  # From Part 2
 ```
 
@@ -104,7 +104,7 @@ Add or update these lines in your `.env` file:
 ```
 # From Part 3 - get these values from Terraform output
 VECTOR_BUCKET=investiva-vectors-YOUR_ACCOUNT_ID
-investiva_API_ENDPOINT=https://xxxxxxxxxx.execute-api.ca-central-1.amazonaws.com/prod/ingest
+investiva_API_ENDPOINT=https://xxxxxxxxxx.execute-api.us-east-1.amazonaws.com/prod/ingest
 investiva_API_KEY=your-api-key-here
 ```
 

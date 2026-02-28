@@ -24,7 +24,7 @@ data "aws_caller_identity" "current" {}
 # ========================================
 
 resource "aws_s3_bucket" "vectors" {
-  bucket = "investiva-vectors-${data.aws_caller_identity.current.account_id}"
+  bucket = "${data.aws_caller_identity.current.account_id}-investiva-vectors"
   
   tags = {
     Project = "investiva"

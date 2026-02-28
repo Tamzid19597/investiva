@@ -9,7 +9,7 @@ import datetime
 import uuid
 
 # Environment variables
-VECTOR_BUCKET = os.environ.get('VECTOR_BUCKET', 'investiva-vectors')
+VECTOR_BUCKET = os.environ.get('VECTOR_BUCKET', '981801296086-investiva-vectors')
 SAGEMAKER_ENDPOINT = os.environ.get('SAGEMAKER_ENDPOINT')
 INDEX_NAME = os.environ.get('INDEX_NAME', 'financial-research')
 

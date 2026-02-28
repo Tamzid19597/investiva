@@ -3,7 +3,7 @@
 
 # Your AWS region for the ingestion infrastructure
 # Should match your DEFAULT_AWS_REGION from .env
-aws_region = "ca-central-1"
+aws_region = "us-east-1"
 
 # SageMaker endpoint name
 # This should be "investiva-embedding-endpoint" if you didn't change it

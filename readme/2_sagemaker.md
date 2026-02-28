@@ -29,7 +29,7 @@ cp terraform.tfvars.example terraform.tfvars
 
 Edit `terraform.tfvars` and set your AWS region (should match your DEFAULT_AWS_REGION):
 ```hcl
-aws_region = "ca-central-1"  # Use your DEFAULT_AWS_REGION from .env
+aws_region = "us-east-1"  # Use your DEFAULT_AWS_REGION from .env
 ```
 
 ## Step 2: Deploy with Terraform
