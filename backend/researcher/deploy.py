@@ -190,6 +190,9 @@ def main():
                                         "RuntimeEnvironmentVariables": {
                                             "OPENAI_API_KEY": os.environ.get("OPENAI_API_KEY", ""),
                                             "GEMINI_API_KEY": os.environ.get("GEMINI_API_KEY", ""),
+                                            "CEREBRAS_API_KEY": os.environ.get("CEREBRAS_API_KEY", ""),
+                                            "NVIDIA_NIM_API_KEY": os.environ.get("NVIDIA_NIM_API_KEY", ""),
+                                            "NVIDIA_NIM_API_BASE": os.environ.get("NVIDIA_NIM_API_BASE", ""),
                                             "INVESTIVA_API_KEY": os.environ.get("INVESTIVA_API_KEY", ""),
                                             "INVESTIVA_API_ENDPOINT": os.environ.get(
                                                 "INVESTIVA_API_ENDPOINT", ""
