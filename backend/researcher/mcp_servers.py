@@ -1,5 +1,5 @@
 """
-MCP server configurations for the Alex Researcher
+MCP server configurations for the Investiva Researcher
 """
 import os
 from agents.mcp import MCPServerStdio
