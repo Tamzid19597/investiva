@@ -88,7 +88,7 @@ wheels = [
 ]
 
 [[package]]
-name = "alex-database"
+name = "Investiva-database"
 version = "0.1.0"
 source = { editable = "../database" }
 dependencies = [
@@ -1598,7 +1598,7 @@ name = "reporter"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
-    { name = "alex-database" },
+    { name = "Investiva-database" },
     { name = "boto3" },
     { name = "langfuse" },
     { name = "openai-agents", extra = ["litellm"] },
@@ -1610,7 +1610,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "alex-database", editable = "../database" },
+    { name = "Investiva-database", editable = "../database" },
     { name = "boto3", specifier = ">=1.40.9" },
     { name = "langfuse", specifier = ">=3.3.4" },
     { name = "openai-agents", extras = ["litellm"], specifier = ">=0.2.6" },
